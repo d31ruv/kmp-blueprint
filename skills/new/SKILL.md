@@ -6,11 +6,18 @@ argument-hint: "[what you already know, e.g. Trail Notes, Android and iOS, no ac
 
 # Set up a new KMP project
 
-1. Read [blueprint.md](blueprint.md) in full before doing anything else. It is the complete instruction.
-2. Follow it from section 1 to the end, in order. Work in the current folder unless the user names another.
+1. Read [blueprint.md](blueprint.md) in full before doing anything else. It holds the rules that are always
+   true, and says when to read the file of each phase:
+   - [plan.md](plan.md): look around, ask, research, show one plan
+   - [build.md](build.md): order of work, what each area must achieve, traps
+   - [platforms.md](platforms.md): design, touch feedback and traps of Android and iOS
+   - [finish.md](finish.md): docs, final checklist, report, improving the blueprint
+2. Follow the phases in order. Work in the current folder unless the user names another.
 3. Treat the details below as answers already given, and skip those questions.
+4. If the folder has a `PROGRESS.md` from an unfinished setup, continue from there. After your context was
+   summarised, read `blueprint.md`, `PROGRESS.md` and the file of the current phase again.
 
-The blueprint in this skill is an installed copy, so do not edit it. For section 12, save your suggested
-changes in the new project as `docs/blueprint-feedback.md`.
+The files in this skill are an installed copy, so do not edit them. Save your suggested changes in the new
+project as `docs/blueprint-feedback.md`.
 
 Details from the user: $ARGUMENTS

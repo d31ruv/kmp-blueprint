@@ -36,17 +36,19 @@ Asking in plain words works too: "set up a new KMP project for a hiking notes ap
 
 ### Other coding agents
 
-The whole blueprint is one Markdown file: [`skills/new/blueprint.md`](skills/new/blueprint.md). Copy it next to an empty folder and tell your agent:
+The blueprint is plain Markdown in [`skills/new`](skills/new). Copy that folder next to an empty one and tell your agent:
 
 > Read `blueprint.md` and set up a new project with it.
+
+It starts with `blueprint.md` and reads the other files when their phase begins.
 
 ## What happens
 
 1. **It looks around.** Which tools are installed, and what can be built and run on this machine.
-2. **It asks what to include.** Platforms, native or shared UI, backend, accounts, offline, push, CI and more. Every question has a recommended answer. Anything you decline leaves nothing behind.
+2. **It asks what to include.** Platforms, native or shared UI, backend, accounts, offline, push, CI, your house rules and more. Every question has a recommended answer. Anything you decline leaves nothing behind.
 3. **It researches.** Current Kotlin, Android and Apple guidance, and a set of versions that work together.
 4. **It shows one plan** with sources, and waits for your approval.
-5. **It builds and checks**, milestone by milestone, running the apps and not only compiling them.
+5. **It builds and checks**, milestone by milestone, running the apps and not only compiling them. It keeps its place in `PROGRESS.md`, so a long setup can continue in a new session.
 6. **It reports** what works, what it could not verify, and what is left for you.
 
 ## What it cares about
@@ -60,7 +62,7 @@ The whole blueprint is one Markdown file: [`skills/new/blueprint.md`](skills/new
 ## Requirements
 
 - An empty folder and a coding agent with web access
-- The usual tools for your platforms: a JDK and the Android SDK for Android, a Mac with Xcode for iOS
+- The usual tools for your platforms: a JDK and the Android SDK for Android, a Mac with Xcode for iOS, or a remote Mac runner such as the ones on GitHub
 
 Building a whole project is a long task and uses a fair amount of your plan's usage.
 
