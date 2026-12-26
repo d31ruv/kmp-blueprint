@@ -1,0 +1,10 @@
+{
+  "name": "kmp-blueprint",
+  "version": "1.0.0",
+  "description": "Set up a new Kotlin Multiplatform project from a tested blueprint: asks what you want, researches the current official docs, then builds the apps, architecture and AGENTS.md",
+  "author": { "name": "d31ruv", "url": "https://github.com/d31ruv" },
+  "homepage": "https://github.com/d31ruv/kmp-blueprint",
+  "repository": "https://github.com/d31ruv/kmp-blueprint",
+  "license": "MIT",
+  "keywords": ["kotlin-multiplatform", "kmp", "android", "ios", "jetpack-compose", "swiftui", "material-3-expressive", "liquid-glass", "architecture", "agents-md", "project-template"]
+}

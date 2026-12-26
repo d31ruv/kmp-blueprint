@@ -1,0 +1,15 @@
+{
+  "name": "kmp-blueprint",
+  "owner": {
+    "name": "d31ruv",
+    "url": "https://github.com/d31ruv"
+  },
+  "description": "A blueprint skill for starting Kotlin Multiplatform projects",
+  "plugins": [
+    {
+      "name": "kmp-blueprint",
+      "source": "./",
+      "description": "Set up a new Kotlin Multiplatform project from a tested blueprint"
+    }
+  ]
+}
